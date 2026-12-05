@@ -1,0 +1,8 @@
+OFFICIAL DATASET REQUIRED
+Upload the official CSV in the dashboard sidebar, or place it in data/raw/.
+Required columns:
+client_id, client_type, gender, country, region, date_of_birth,
+acquisition_purpose, loan_applied, referral_channel, satisfaction_score
+
+No official buyer CSV was present alongside the Project 2 PRD when this package was created.
+Synthetic demo records are generated inside the app for interface testing only.
